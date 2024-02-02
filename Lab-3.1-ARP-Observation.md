@@ -1,0 +1,3 @@
+I used wireshark and pinging to create and observe ARP requests/replies. The important command for this lab was a command prompt command 'arp -d', which clears the ARP cache. Another useful trick is the 'arp' filter I used in Wireshark. This allowed me to only observe ARP packets, and filter out the other noise. The lab was very straightforward, so I didn't encounter any problems. 
+
+You can dump your ARP cache on linux with a bash one liner: ' > ip link set arp off dev eth0 ; ip link set arp on dev eth0 ' this is assuming your network interface is eth0. I find ARP to be easy to understand conceptually, its basically just a call and response, but the call is broadcasted across an entire network.
