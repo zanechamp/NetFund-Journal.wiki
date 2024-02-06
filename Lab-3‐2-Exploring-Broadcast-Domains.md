@@ -1,0 +1,4 @@
+In this lab we examined ping packets from both the sending and receiving end. We used Wireshark, which means the 'icmp' filter was vital for this lab. The main problem I had with this lab is that I did it without a partner. Instead, I used a virtual machine to interact with my local machine. The problem with using a VM is that the connection route is different than two regular computers. In the future I should probably just do it with a partner.
+
+ARP is a broadcast protocol used to determine network routes between two systems. It goes out to everybody on the same LAN, and anybody who has the necessary information responds.
+Capturing network traffic is easy with Wireshark. I've been messing around with Wireshark for a couple years so I'm pretty comfortable already. It's important to use filters to help get to the packets you want.
