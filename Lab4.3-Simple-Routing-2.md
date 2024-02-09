@@ -1,0 +1,5 @@
+In this lab we analyzed how a router navigates packets around a network using packet tracer. We configured a router to assign IPs to different interfaces.
+
+Simulation mode is useful for watching a packet at each stop along its way to its destination. Click on the 'simulation' button on the bottom right of packet tracer and expand the window to show the 'edit filters' button. Then check the 'HTTP' box to view HTTP packets. Using the forward button, you can control the packet's movement through the network. You can save a router's configuration simply by clicking the 'save' button next to 'NVRAM' in the config tab. 
+
+**Always** make sure every device is powered on when you're trying to use it. I ran into that problem where a switch in the Skiff network was accidentally turned off and I couldn't figure out why for a couple minutes.
