@@ -1,0 +1,1 @@
+In this lab we used Cisco's packet tracer tool to demonstrate how ARP fills out a MAC address table in a switch. It was a fairly straightforward lab, although it's always important to make sure you're using the right type of tech (in this case the right type of switch). The '> show mac-address-table' command is self explanatory and also vital for completing this lab. 
