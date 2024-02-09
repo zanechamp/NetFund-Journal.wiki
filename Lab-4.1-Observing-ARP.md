@@ -1,1 +1,3 @@
-In this lab we used Cisco's packet tracer tool to demonstrate how ARP fills out a MAC address table in a switch. It was a fairly straightforward lab, although it's always important to make sure you're using the right type of tech (in this case the right type of switch). The '> show mac-address-table' command is self explanatory and also vital for completing this lab. 
+In this lab we used Cisco's packet tracer tool to demonstrate how ARP fills out a MAC address table in a switch. It was a fairly straightforward lab, although it's always important to make sure you're using the right type of tech (in this case the right type of switch).
+
+ The '> show mac-address-table' command is self explanatory and also vital for completing this lab. Assigning IPs and Subnets is also easy, you can just click on the computer and then click 'config' to input the addresses.
