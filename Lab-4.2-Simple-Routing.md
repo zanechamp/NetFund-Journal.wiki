@@ -1,0 +1,5 @@
+In this lab we observed the basic routing process a switch goes through to control network traffic. There were a couple important technical details to remember in the future:
+You can set the gateway address on a computer by going to the 'settings' page in the 'config' tab. You can also set the IP and subnet in the 'config' tab, but you'll want to click on your ethernet interface page.
+Simulation mode also allows you to analyze packets as they travel through the network. All you have to do to enter simulation mode is by clicking the 'simulation' button in the bottom right. If you want to filter out the packet types, make sure to first expand the simulation window to reveal the 'edit filter' button at the bottom. Then just check/uncheck the protocols you want to see.
+
+This lab was very helpful conceptually in order to visualize the network process.
