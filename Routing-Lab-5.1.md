@@ -1,0 +1,3 @@
+In this lab we set up multiple subnets all connected to the same router. We then pinged computers from different subnets, and observed the packets using a packet sniffer. The most important troubleshooting step for this lab was making sure that the device had the ports needed. I initially connected my router's ethernet port to a switch's console port. After realizing what I did, I installed a NM-1CFE module that gave the switch more ethernet ports.
+
+I connected to the router via ethernet. As I mentioned above, it's important you connect ethernet to ethernet (obviously). If you mismatch your ports, the information will not route correctly.
