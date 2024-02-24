@@ -1,0 +1,5 @@
+In this lab we built a large network of various subnetwork. Each network has a subnet mask of 255.255.255.224 which allows for 32 hosts per network. I learned about two new networking technologies: RIP networking, and NIM-2T modules. RIP tables are a way of statically 'advertising' the network outside of the router's LAN. In this lab I added the 192.168.1.0 network to each of the router's RIP tables, because all of the LANs fell within that 192.168.1.0-255 range. 
+
+In this lab we also installed NIM-2T modules in all three routers, which allowed for serial connections. It's important that you set the clocking rate of each serial connection to be the same, otherwise they won't be able to route information.
+
+The only additional tip I can think of is to try sending PDUs multiple times, because sometimes they can fail for no reason.
