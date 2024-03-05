@@ -1,0 +1,3 @@
+I had a lot of trouble with this lab. It took about half an hour to set it up as it should be, and then I spent another hour trying to troubleshoot. I don't know what the problem with this lab was, except maybe I was supposed to used RIPv2...? Either way the lab didn't work for me. I'm extremely frustrated, and haven't been able to get ANY useful information from the internet (there are a lot of useless articles taking up space on the web).
+
+The benefit I got from this lab was practicing my subnetting math, which isn't super hard. As long as you take the time to set up a table with CIDR, increment, Net address, first useable, last useable, and broadcast address you'll be fine.
