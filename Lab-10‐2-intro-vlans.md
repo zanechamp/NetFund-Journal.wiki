@@ -1,0 +1,3 @@
+In this lab we learned to set up a vlan in a switch using packet tracer. It was fairly straightforward, the hardest part of the lab was actually setting up rip so each router could communicate with each other. VLANs are super easy to configure, just assign a number and name through the switch and then set the appropriate port to the VLAN number you want.
+
+Not much to this lab. I had to rebuild it from scratch because the practice file didn't work with my version of packet tracer. Otherwise, it was easy.
