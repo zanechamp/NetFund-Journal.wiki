@@ -1,0 +1,3 @@
+In this lab I configured a network of switches, each on a different 'floor', to host VLANs in order to segregate the company's different departments across the three floors.
+
+Creating VLANs on a switch is easy using the GUI. You just need to access the 'VLAN Database' and add the VLAN number and name that you want to use. Once you've added your VLANs to the database, you'll need to assign each active port to it's VLAN. If the port is an Access port, then you'll want to assign the VLAN. If the port is going to be a Trunk port, then you'll want to make sure to have all the VLANs you want to share with the other switch enabled.
